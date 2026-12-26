@@ -1,0 +1,4 @@
+method,context_relevance,answer_relevance,faithfulness
+dense,0.77,0.887,0.879
+hybrid,0.702,0.877,0.872
+sparse,0.658,0.842,0.786

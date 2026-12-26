@@ -1,0 +1,12 @@
+# Python 3.11. Ollama must be installed separately.
+ollama>=0.3.0
+faiss-cpu>=1.8.0
+rank-bm25>=0.2.2
+langchain-text-splitters>=0.2.0
+numpy>=1.26.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+tqdm>=4.66.0
+jupyterlab>=4.2.0
+ipykernel>=6.29.0
